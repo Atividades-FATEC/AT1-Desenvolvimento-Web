@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Trabalhos | Aurélio Creator{% endblock %}
+{% block content %}
+<section class="works-page">
+    <div class="works-content">
+        <p class="section-label">PORTFÓLIO</p>
+        <h1>Trabalhos<br>realizados.</h1>
+        <p class="works-description">Confira alguns dos projetos audiovisuais que já produzi e editei.</p>
+        <div id="projetosCarousel" class="carousel slide custom-carousel" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#projetosCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Projeto 01"></button>
+                <button type="button" data-bs-target="#projetosCarousel" data-bs-slide-to="1"
+                    aria-label="Projeto 02"></button>
+                <button type="button" data-bs-target="#projetosCarousel" data-bs-slide-to="2"
+                    aria-label="Projeto 03"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-slide-content">
+                        <p class="section-label">PROJETO 01</p>
+                        <h3>Projeto 01</h3>
+                        <a href="https://www.instagram.com/p/DX0Pq0VM9ZP/" target="_blank" rel="noopener noreferrer"
+                            class="button">Ver no Instagram</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-slide-content">
+                        <p class="section-label">PROJETO 02</p>
+                        <h3>Projeto 02</h3>
+                        <a href="https://www.instagram.com/p/DZI2a7Spwtr/" target="_blank" rel="noopener noreferrer"
+                            class="button">Ver no Instagram</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-slide-content">
+                        <p class="section-label">PROJETO 03</p>
+                        <h3>Projeto 03</h3>
+                        <a href="https://www.instagram.com/p/DR3JI8ojStb/" target="_blank" rel="noopener noreferrer"
+                            class="button">Ver no Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#projetosCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#projetosCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </div>
+    </div>
+</section>
+{% endblock %}
